@@ -1,0 +1,26 @@
+{
+  "name": "molese-wifi",
+  "version": "1.0.0",
+  "description": "WiFi discovery service using mDNS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "browse": "node browser.js",
+    "scan": "node scanner.js",
+    "client": "node client.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["wifi", "mdns", "discovery", "bonjour", "network"],
+  "author": "molese",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bonjour": "^3.5.1",
+    "express": "^5.2.1",
+    "multicast-dns": "^7.2.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
